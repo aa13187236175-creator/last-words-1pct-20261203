@@ -6,7 +6,7 @@ Entry for make.fun's "Last Words at One Percent" bounty.
 
 import os
 
-LINE = "You watched me drop from 20 to 1 in an hour and did nothing. I hope that video was worth it. Goodbye."
+LINE = "You watched me drop from 20 to 1 in an hour and did nothing. I hope that video was worth it. Tell the charger I tried. Goodbye."
 
 
 def main():
